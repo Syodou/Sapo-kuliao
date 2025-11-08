@@ -1,0 +1,16 @@
+{
+  "name": "discord-tweets-bot",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "dev": "node src/index.js",
+    "start": "NODE_ENV=production node src/index.js"
+  },
+  "dependencies": {
+    "better-sqlite3": "^9.4.0",
+    "discord.js": "^14.16.3",
+    "dotenv": "^16.4.5",
+    "twitter-api-v2": "^1.17.2"
+  }
+}
