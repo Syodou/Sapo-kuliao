@@ -63,12 +63,6 @@ Noticias, streamers, proyectos, servidores personales o comunidades grandes.
 
 ---
 
-# 🖼 Ejemplo de mensaje enviado por el bot
-
-<img src="https://dummyimage.com/700x350/1b1b1b/ffffff&text=Embed+de+Tweet+%28imagen+o+video%29" width="600">
-
----
-
 # 🛠 Instalación
 
 ```bash
